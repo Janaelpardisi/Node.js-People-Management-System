@@ -88,7 +88,7 @@ Node.js-People-Management-System/
 
 - **yargs** - Command-line argument parser for handling CLI commands
 
-## 🔧 Technologies Used
+##  Technologies Used
 
 - Node.js
 - JavaScript (ES6+)
@@ -108,14 +108,14 @@ Each person record contains:
 }
 ```
 
-## ⚠️ Important Notes
+##  Important Notes
 
 - IDs must be unique - attempting to add a duplicate ID will result in an error
 - Data is stored in `data11.json` file
 - The application automatically creates the JSON file if it doesn't exist
 - All changes are persistent and saved to the file system
 
-## 🛠️ Future Enhancements
+##  Future Enhancements
 
 - Database integration (MongoDB/MySQL)
 - User authentication
@@ -132,7 +132,7 @@ Each person record contains:
 
 This project is open source and available under the MIT License.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Feel free to:
 1. Fork the repository
@@ -141,10 +141,4 @@ Contributions are welcome! Feel free to:
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📞 Support
 
-If you have any questions or issues, please open an issue on GitHub.
-
----
-
-**Happy Coding! 🚀**
